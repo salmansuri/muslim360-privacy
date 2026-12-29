@@ -309,7 +309,7 @@
         </div>
         <div class="meta-card">
           <span class="meta-label">Last Updated</span>
-          <strong>October 18, 2026</strong>
+          <strong>December 29, 2026</strong>
         </div>
       </div>
     </section>
@@ -325,9 +325,9 @@
             By using the app, you agree to the practices described in this Privacy Policy.
           </p>
           <div class="highlight">
-            Muslim360 has no advertising, no third-party analytics, and no accounts for ordinary users. Prayer times and Qibla
-            are calculated on your device. A few optional features, described below, send limited information to our servers
-            so that they can work.
+            Muslim360 has no advertising, no tracking and no user accounts. Prayer times and Qibla are calculated on your
+            device. A few features, described below, send limited information to servers so that they can work. We do not
+            link it to your name, email address or Apple Account.
           </div>
         </div>
 
@@ -347,10 +347,11 @@
           <h2><span class="num">2</span> Information Sent to Our Servers</h2>
           <p>Some features need a server to work. When you use them, the app sends the following:</p>
           <ul>
-            <li><strong>Live Activity prayer countdowns:</strong> if you turn on Live Activities, the app sends a random identifier it creates for your installation, a Live Activity push token, your city name, your location coordinates, your time zone, your calculation settings and the upcoming prayer and iqamah times, so our server can start and update the countdown on your Lock Screen at the right moments.</li>
+            <li><strong>Live Activity prayer countdowns:</strong> if you turn on Live Activities, the app sends a random identifier it creates for your installation, a Live Activity push token, your approximate location (rounded to about 1 km), your time zone, your calculation settings and the upcoming prayer times, so our server can start and update the countdown on your Lock Screen at the right moments. Version 3.1 and earlier also send your city name and unrounded coordinates; our server removes the city name and rounds the coordinates before saving them.</li>
             <li><strong>Iqamah times:</strong> when the app requests a mosque's iqamah times, it sends the mosque's identifier and an Apple App Attest token that proves the request comes from a genuine copy of the app. This does not identify you.</li>
             <li><strong>Mosque search:</strong> the text you type and, for nearby results, your approximate location are used to find mosques. They may be sent to Apple Maps and to public web search services to locate a mosque's public details.</li>
-            <li><strong>Time zone lookup:</strong> your coordinates may be sent to a time zone service to find the correct time zone for your prayer times.</li>
+            <li><strong>Time zone lookup:</strong> your coordinates may be sent to Apple to find the correct time zone for your prayer times. Version 3.1 and earlier may send them to Open-Meteo instead.</li>
+            <li><strong>Technical diagnostics:</strong> the Google Firebase software in the app may send Google limited technical information about how it is running. See section 5.</li>
           </ul>
           <p>The installation identifier is random, is not your name, email address or Apple Account, and is reset if you delete and reinstall the app.</p>
         </div>
@@ -379,8 +380,13 @@
         <div class="section">
           <h2><span class="num">5</span> Advertising, Analytics and Tracking</h2>
           <p>
-            Muslim360 contains no advertising and no advertising SDKs. It does not use third-party analytics or crash
-            reporting SDKs, and it does not track you across other companies' apps or websites.
+            Muslim360 contains no advertising and no advertising SDKs, and it does not track you across other companies' apps
+            or websites. We do not use an analytics or crash reporting service.
+          </p>
+          <p>
+            The app includes Google Firebase software to load mosque information. Google declares that this software may
+            collect limited diagnostic data for analytics, and that this data is not linked to your identity or used for
+            tracking.
           </p>
         </div>
 
@@ -392,10 +398,10 @@
             <li><strong>Apple:</strong> notifications, Live Activities, iCloud, Maps, App Attest and subscription purchases.</li>
             <li><strong>Supabase:</strong> the database for mosque pages and Live Activity scheduling.</li>
             <li><strong>Cloudflare:</strong> the service that delivers iqamah times and Live Activity updates.</li>
-            <li><strong>Google Firebase:</strong> storage of mosque information.</li>
+            <li><strong>Google Firebase:</strong> storage of mosque information, and the technical diagnostics described in section 5.</li>
             <li><strong>Cloudinary:</strong> hosting for mosque photos shown in the app.</li>
             <li><strong>Quran content providers</strong> (such as alquran.cloud and islamic.network): Quran text, translations and recitation audio that the app downloads.</li>
-            <li><strong>Open-Meteo:</strong> time zone lookup.</li>
+            <li><strong>Open-Meteo:</strong> time zone lookup, in version 3.1 and earlier only.</li>
           </ul>
           <p>
             As with any internet service, these providers receive your IP address and the technical details of each request.
@@ -409,7 +415,7 @@
           <p>
             Information on your device stays there until you delete it or remove the app. Records on our servers that are
             tied to your installation identifier are kept while you use the related feature. Turning off Live Activities
-            tells our server to stop using the corresponding record.
+            in the app tells our server to delete the corresponding record, once your device can reach it.
           </p>
           <p>
             You can ask us to delete the server records associated with your installation by emailing us at the address
